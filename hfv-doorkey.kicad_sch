@@ -15000,7 +15000,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7458c8bb-12e1-4dec-a82f-d43d30685af1")
 		(property "Reference" "#PWR012"
 			(at 245.11 71.12 0)
