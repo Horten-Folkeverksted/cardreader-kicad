@@ -13608,7 +13608,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 85.09 132.08 0)
+		(at 92.71 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13616,7 +13616,7 @@
 		(dnp no)
 		(uuid "5c32ec84-bea9-4e63-a4e6-5174a0a67057")
 		(property "Reference" "#PWR030"
-			(at 85.09 135.89 0)
+			(at 92.71 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13625,7 +13625,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 85.09 127 90)
+			(at 92.71 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13633,7 +13633,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 132.08 0)
+			(at 92.71 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13642,7 +13642,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 132.08 0)
+			(at 92.71 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13651,7 +13651,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 85.09 132.08 0)
+			(at 92.71 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17787,7 +17787,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 92.71 132.08 0)
+		(at 85.09 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17795,7 +17795,7 @@
 		(dnp no)
 		(uuid "d463e63f-f9a4-40cb-b595-6fb05ca8e749")
 		(property "Reference" "#PWR031"
-			(at 92.71 135.89 0)
+			(at 85.09 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17804,7 +17804,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 92.71 127 90)
+			(at 85.09 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17812,7 +17812,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 132.08 0)
+			(at 85.09 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17821,7 +17821,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 132.08 0)
+			(at 85.09 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17830,7 +17830,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 92.71 132.08 0)
+			(at 85.09 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
