@@ -1,0 +1,8 @@
+*.bak
+*.xml
+*.csv
+*.pdf
+bom
+gerber
+fp-info-cache
+hfv-doorkey-backups
