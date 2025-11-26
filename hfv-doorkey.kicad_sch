@@ -6316,10 +6316,6 @@
 		(uuid "510ae2fc-f8ca-4622-8554-bfa4fecd8a69")
 	)
 	(no_connect
-		(at 259.08 49.53)
-		(uuid "52c59d83-7de1-4de2-9e4d-cdec92d2311b")
-	)
-	(no_connect
 		(at 86.36 223.52)
 		(uuid "5bbc1013-d391-4bf2-a39e-fb04982ea1f9")
 	)
@@ -6380,16 +6376,22 @@
 		(uuid "d529a551-b03b-4a74-bf6d-b1dec0fab68c")
 	)
 	(no_connect
-		(at 105.41 214.63)
-		(uuid "daecedf9-dfef-4dd7-bcaa-6ff3723d7d9f")
-	)
-	(no_connect
 		(at 234.95 83.82)
 		(uuid "e2a63ddc-2757-4c5d-b675-9738228ef2d4")
 	)
 	(no_connect
 		(at 101.6 223.52)
 		(uuid "eb44f245-adda-4440-b14f-4a235621130b")
+	)
+	(wire
+		(pts
+			(xy 255.27 49.53) (xy 259.08 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "005bb52c-1d3d-47e8-9c91-179c89fe8761")
 	)
 	(wire
 		(pts
@@ -8713,6 +8715,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 214.63) (xy 115.57 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f77a7b07-dd40-49ce-ac6e-34fe371c747e")
+	)
+	(wire
+		(pts
 			(xy 59.69 58.42) (xy 59.69 26.67)
 		)
 		(stroke
@@ -9203,6 +9215,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RFID_~{RST}"
+		(shape bidirectional)
+		(at 115.57 214.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "2e36b6a2-4173-4525-aa43-6501daf551e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.6048 214.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -10100,6 +10134,28 @@
 		(uuid "baa31739-2245-4583-82be-c095775535c3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 43.5595 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RFID_~{RST}"
+		(shape bidirectional)
+		(at 255.27 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "bccf9e11-d890-4b99-88a4-3389234dcc97")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 245.2352 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16054,7 +16110,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 251.46 52.07 0)
+			(at 250.19 52.07 90)
 			(effects
 				(font
 					(size 1.27 1.27)

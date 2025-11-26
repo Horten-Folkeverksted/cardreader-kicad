@@ -59,7 +59,7 @@
         }
       ],
       "drc_exclusions": [
-        "courtyards_overlap|108564999|89977939|bbfaa07d-81ea-4150-8950-21f5c04aa53a|d2971cc9-a3dc-41b6-897e-2e5f322a9622",
+        "courtyards_overlap|110649999|89671482|bbfaa07d-81ea-4150-8950-21f5c04aa53a|d2971cc9-a3dc-41b6-897e-2e5f322a9622",
         "courtyards_overlap|63850001|54920001|3f4c7037-04fb-4029-b1b5-2016ac31c4a9|d2971cc9-a3dc-41b6-897e-2e5f322a9622",
         "courtyards_overlap|66700001|54480001|d2971cc9-a3dc-41b6-897e-2e5f322a9622|e6345416-29e3-4bfa-b54c-5f636c1ee694",
         "courtyards_overlap|66720001|52050001|8235c3c0-9827-4d40-b39b-c431f999c1b1|d2971cc9-a3dc-41b6-897e-2e5f322a9622",
