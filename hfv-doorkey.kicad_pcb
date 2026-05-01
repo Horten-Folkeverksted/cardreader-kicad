@@ -1,7 +1,7 @@
 (kicad_pcb
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(general
 		(thickness 1.6)
 		(legacy_teardrops no)
@@ -9,34 +9,34 @@
 	(paper "A4")
 	(layers
 		(0 "F.Cu" signal)
-		(31 "B.Cu" signal)
-		(32 "B.Adhes" user "B.Adhesive")
-		(33 "F.Adhes" user "F.Adhesive")
-		(34 "B.Paste" user)
-		(35 "F.Paste" user)
-		(36 "B.SilkS" user "B.Silkscreen")
-		(37 "F.SilkS" user "F.Silkscreen")
-		(38 "B.Mask" user)
-		(39 "F.Mask" user)
-		(40 "Dwgs.User" user "User.Drawings")
-		(41 "Cmts.User" user "User.Comments")
-		(42 "Eco1.User" user "User.Eco1")
-		(43 "Eco2.User" user "User.Eco2")
-		(44 "Edge.Cuts" user)
-		(45 "Margin" user)
-		(46 "B.CrtYd" user "B.Courtyard")
-		(47 "F.CrtYd" user "F.Courtyard")
-		(48 "B.Fab" user)
-		(49 "F.Fab" user)
-		(50 "User.1" user)
-		(51 "User.2" user)
-		(52 "User.3" user)
-		(53 "User.4" user)
-		(54 "User.5" user)
-		(55 "User.6" user)
-		(56 "User.7" user)
-		(57 "User.8" user)
-		(58 "User.9" user)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+		(47 "User.5" user)
+		(49 "User.6" user)
+		(51 "User.7" user)
+		(53 "User.8" user)
+		(55 "User.9" user)
 	)
 	(setup
 		(stackup
@@ -80,9 +80,10 @@
 		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
+		(tenting front back)
 		(pcbplotparams
-			(layerselection 0x00010fc_ffffffff)
-			(plot_on_all_layers_selection 0x0000000_00000000)
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions no)
 			(usegerberattributes yes)
@@ -92,7 +93,6 @@
 			(dashed_line_gap_ratio 3.000000)
 			(svgprecision 4)
 			(plotframeref no)
-			(viasonmask no)
 			(mode 1)
 			(useauxorigin no)
 			(hpglpennumber 1)
@@ -100,16 +100,19 @@
 			(hpglpendiameter 15.000000)
 			(pdf_front_fp_property_popups yes)
 			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
 			(dxfpolygonmode yes)
 			(dxfimperialunits yes)
 			(dxfusepcbnewfont yes)
 			(psnegative no)
 			(psa4output no)
-			(plotreference yes)
-			(plotvalue yes)
-			(plotfptext yes)
-			(plotinvisibletext no)
+			(plot_black_and_white yes)
 			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
@@ -244,20 +247,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c5ece1bf-fc86-4c16-9f4b-d2bdd25337d3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4e69d0fc-69c8-484e-ace7-b9c17632af52")
@@ -269,7 +260,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6b6fda5c-2ee8-46df-a9c4-916f049f4008")
@@ -282,7 +273,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/be9d30b8-527e-4d4b-8650-76b26bb77e24")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -482,6 +473,7 @@
 			)
 			(uuid "345a7750-91ba-4c42-82bf-19db8c785bd1")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -512,20 +504,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1371c56b-4e7c-4c34-90b5-d8d1cd9fb03d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "abfdb94e-b3d3-4ecf-abcd-5457ecf0509d")
@@ -537,7 +517,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8881c2c3-4534-4d4a-b05e-d8be0d557d6a")
@@ -550,7 +530,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/d8919634-dade-40f7-ae11-217d3aedb94a")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -750,6 +730,7 @@
 			)
 			(uuid "da5b3682-b4fd-4ab2-904c-443e63542a55")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -780,20 +761,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ce43a9cb-68d8-47be-90c3-658e608b1c41")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c7be5271-4a3b-406b-b67e-93c2d086d23b")
@@ -805,7 +774,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5551846e-9808-49a8-a786-835acf67fc99")
@@ -818,7 +787,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/145bf873-0c77-4391-bae3-a66b90681838")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -1018,6 +987,7 @@
 			)
 			(uuid "7b309e4a-97fd-4321-b4d5-2d65a239b2f0")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_TopBottom"
 		(layer "F.Cu")
@@ -1047,19 +1017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_TopBottom"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "26101dd6-2cd7-4f79-8d28-9b81cb4a7c5d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1085,7 +1043,7 @@
 		)
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/2243c801-8c17-44ba-9198-b6e3dcc3f88e")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
@@ -1095,7 +1053,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "1183d2ca-2e99-46bb-b21c-fb74b8e4d71b")
 		)
@@ -1106,7 +1064,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "dc6683cd-c3cc-41bf-b0d2-0f2d6845e4f0")
 		)
@@ -1150,6 +1108,7 @@
 			(pintype "input")
 			(uuid "258d316a-9ffd-45dc-9266-9d9691be38f3")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Converter_DCDC:Converter_DCDC_Murata_OKI-78SR_Vertical"
 		(layer "F.Cu")
@@ -1175,18 +1134,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Converter_DCDC:Converter_DCDC_Murata_OKI-78SR_Vertical"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f572ea80-bf23-4bdf-9dae-2ecec13d9cbf")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1229,7 +1176,7 @@
 		)
 		(property ki_fp_filters "Converter*DCDC*Murata*OKI*78SR*Vertical*")
 		(path "/d0acf3ab-fb7a-4630-8602-7a756bfd8a20")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -1625,6 +1572,7 @@
 			(pintype "power_out")
 			(uuid "04f80878-d63d-4045-9201-1e480a96324d")
 		)
+		(embedded_fonts no)
 		(model ":KICAD7_3DMODEL_DIR:Converter_DCDC.3dshapes/Converter_DCDC_RECOM_R-78E-0.5_THT.step"
 			(offset
 				(xyz 0 0 0)
@@ -1665,19 +1613,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_TopBottom"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "346bc3d1-b254-4bc0-9938-98a1757ee9a3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1703,7 +1639,7 @@
 		)
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/9c7e8a21-e0cf-40ae-b4db-b13fb2037884")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
@@ -1713,7 +1649,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "668d3394-3448-4a74-9d96-ee3169790782")
 		)
@@ -1724,7 +1660,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "4f8fe3e8-287d-4082-8f81-afa98d6a7f0d")
 		)
@@ -1768,6 +1704,7 @@
 			(pintype "input")
 			(uuid "cb05763b-4f81-4b53-a553-150c57dd0031")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -1797,20 +1734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 90)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "9ee5d39e-425c-4caf-b1a9-f6a8bdece021")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -1838,7 +1762,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/79da1459-e331-405b-8b9e-e08643dc89f6")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -2038,6 +1962,7 @@
 			)
 			(uuid "52842f5b-acf9-44aa-b0e1-0d2c69e1ba98")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -2068,20 +1993,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "df91f5a6-85bc-4795-b903-f5ab75a14142")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "64eba792-8492-450e-938d-c34e034f9cb1")
@@ -2093,7 +2006,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8055068c-38ff-4915-92fd-8bc1c39d33a4")
@@ -2106,7 +2019,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/6ae21e10-7ca4-4453-ba5d-4f4dad8c2792")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -2306,6 +2219,7 @@
 			)
 			(uuid "d85e5028-2699-459a-92bb-82c0e5b2d926")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -2336,19 +2250,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c48392a7-e207-4365-ae0f-1acc90dce3ad")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2374,7 +2276,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/9e95dacd-4405-4b0b-bb7b-5d9077d99706")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -2574,6 +2476,7 @@
 			)
 			(uuid "6631a152-7aa1-4c03-b69a-765749125b2f")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -2604,20 +2507,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0eb17a23-97e5-45ca-a276-33e84d27f441")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "83d9d13e-397e-42f2-8be1-ee2880401f4b")
@@ -2629,7 +2520,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ff5717b2-a224-4f21-955a-4868abd0a2bd")
@@ -2642,7 +2533,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/1eebbbfb-5a83-4bdd-806a-da78c134dd41")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -2842,6 +2733,7 @@
 			)
 			(uuid "6add2f58-1f1a-4ebe-923d-7a5a12dac50c")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -2871,20 +2763,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "26f76272-0a3c-4301-8052-a43b7dde2869")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b660fa0b-fd5f-4845-a98d-dd14a2aa4999")
@@ -2896,7 +2776,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cc952dc7-3f38-4d33-ae83-af4297f45ff4")
@@ -2909,7 +2789,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/5237f143-2e14-4aab-85eb-7e1888cd66e1")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -3109,6 +2989,7 @@
 			)
 			(uuid "ed930d4e-1139-4f03-9634-ac0c1bdc0e6e")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_TopBottom"
 		(layer "F.Cu")
@@ -3138,19 +3019,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_TopBottom"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7ae1acca-ef7a-4840-9666-707a2b425162")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3176,7 +3045,7 @@
 		)
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/2b35c02a-a705-41cb-8f6c-45b76833ff53")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
@@ -3186,7 +3055,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "b00dc054-249f-45eb-aa63-695bf34f49cc")
 		)
@@ -3197,7 +3066,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "74fdd6e7-4bf9-4873-97fd-a1da9a7324ef")
 		)
@@ -3241,6 +3110,7 @@
 			(pintype "input")
 			(uuid "a8e5020a-97ee-471c-abea-bbf252318454")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_TopBottom"
 		(layer "F.Cu")
@@ -3270,20 +3140,8 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_TopBottom"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "101555ab-a139-4fa8-9bc2-cda3d277841e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "950b29e8-3b44-4bb7-af12-7c0e7f8fb249")
@@ -3295,7 +3153,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "30acf83e-5ff0-45c9-9006-b0c5fc91687e")
@@ -3308,7 +3166,7 @@
 		)
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/c23c7b78-bb26-484a-9394-7292ec6a2954")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
@@ -3318,7 +3176,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "e888161b-2142-49fd-b153-bae5faa03978")
 		)
@@ -3329,7 +3187,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "a292fcfc-2c16-492e-b7a7-410b15f48df6")
 		)
@@ -3373,6 +3231,7 @@
 			(pintype "input")
 			(uuid "d487c540-5a19-4ff0-b9af-ebfcc6cbadfd")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -3403,20 +3262,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "426aaadb-6b2e-4bdc-9d7c-30b248b81bff")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a4ab8dae-30ba-48c1-b13e-21fcf71d1c6e")
@@ -3428,7 +3275,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ce318e38-b708-42e9-95d6-c212476dd0fb")
@@ -3441,7 +3288,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/c7a47250-b749-46a8-8122-05b59107a398")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -3641,6 +3488,7 @@
 			)
 			(uuid "41a43f35-1be7-464f-9b10-456ecbc81206")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Connector_Wago:Wago_734-135_1x05_P3.50mm_Vertical"
 		(layer "F.Cu")
@@ -3670,20 +3518,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wago:Wago_734-135_1x05_P3.50mm_Vertical"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "099fe5f2-8cea-4fe9-91a4-5d1224b905e5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c13bba24-5e9d-40bc-b7d4-510f5a2afb7a")
@@ -3695,7 +3531,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9f355ec3-e265-48fe-ae3e-b67e8bd362f6")
@@ -3720,7 +3556,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/0c797d8c-1587-4fec-a46b-fbd1b8b40a3b")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -4115,6 +3951,7 @@
 			(pintype "passive")
 			(uuid "6fe4c408-fd72-4ea5-8a43-0748d232d6f5")
 		)
+		(embedded_fonts no)
 		(model "${KIPRJMOD}/EBWA-05-A.STEP"
 			(offset
 				(xyz 7 0 0)
@@ -4156,19 +3993,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f750e49b-0ff8-4cf7-90cc-61ed1be0df2a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4194,7 +4019,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/510068d4-865c-4b6e-bede-e7786eec2844")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -4394,6 +4219,7 @@
 			)
 			(uuid "a03044fb-6f40-47df-a41d-63150a672dda")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -4424,20 +4250,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bf0bcd1a-c017-4526-a3da-2ae19cacbd52")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "66110965-d914-4f3b-bb34-e3151d97dfba")
@@ -4449,7 +4263,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "462b8005-aed6-412f-8a45-fb7ae7c91f88")
@@ -4462,7 +4276,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/ddd2a121-c1d0-410c-8c8f-89460a935a14")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -4662,6 +4476,7 @@
 			)
 			(uuid "470634e2-135d-467f-860d-12f330c70f67")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -4692,19 +4507,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "28e3eab5-7e91-4f37-a124-31e3b80e521d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4730,7 +4533,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/6bb1ae73-83a0-4ed6-a48b-25dc9f5b5aa1")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -4930,6 +4733,7 @@
 			)
 			(uuid "2e4880c1-8e84-4fdc-9a08-d53316550cd9")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -4960,19 +4764,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e4b06fc1-8da3-42fc-be4f-88ebb4510277")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4998,7 +4790,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/da0dd9e3-caf5-4a42-85e6-027c4b70070d")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -5198,6 +4990,7 @@
 			)
 			(uuid "0991b7fd-b1c6-4467-bed4-d87c6f75bafb")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Potentiometer_THT:Potentiometer_Bourns_3386C_Horizontal"
 		(layer "F.Cu")
@@ -5227,19 +5020,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3386C_Horizontal"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "74491b4b-8bec-4ca1-96cc-b10a3acc20e3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5265,7 +5046,7 @@
 		)
 		(property ki_fp_filters "Potentiometer*")
 		(path "/6586e0d5-f80d-4fa0-8412-e62376f051e2")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -5432,6 +5213,7 @@
 			(pintype "passive")
 			(uuid "1c47e26a-9585-4cd5-a3cb-55615fac87e6")
 		)
+		(embedded_fonts no)
 		(model ":KICAD7_3DMODEL_DIR:Potentiometer_THT.3dshapes/Potentiometer_Bourns_3296W_Vertical.step"
 			(offset
 				(xyz 0 0 0)
@@ -5472,20 +5254,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6c34b7ab-ee99-42b0-8a74-dc197613c943")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "77862a0e-6861-4842-8f6e-248359fb9711")
@@ -5497,7 +5267,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "31014f52-fd20-42eb-82e6-50ede8ea228f")
@@ -5522,7 +5292,7 @@
 		)
 		(property ki_fp_filters "BarrelJack*")
 		(path "/5d5e8412-b5bd-4dc7-9243-64f61b5cc470")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -5826,6 +5596,7 @@
 			(pintype "passive")
 			(uuid "cdaf1292-7ff4-4549-8fc1-5f23df83bd33")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Connector_BarrelJack.3dshapes/BarrelJack_CUI_PJ-102AH_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -5877,19 +5648,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Horizontal"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d0af4f9c-8a79-457b-b366-007361ff58b6")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5927,7 +5686,7 @@
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/3c30a6f9-8c5f-43d9-a23a-23944f782e27")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -6937,6 +6696,7 @@
 			(pintype "passive")
 			(uuid "45461fce-6a4b-495d-9506-6dfda5b2afb2")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x08_P2.54mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -6988,18 +6748,6 @@
 				)
 			)
 		)
-		(property "Footprint" "Display:WC1602A"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3ec01d1c-5427-46a9-a1ed-55965b08d3bc")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" "http://www.wincomlcd.com/pdf/WC1602A-SFYLYHTC06.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -7038,7 +6786,7 @@
 		)
 		(property ki_fp_filters "*WC*1602A*")
 		(path "/60f704da-841b-43b7-8301-c79326e499cd")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -7554,6 +7302,7 @@
 			(pintype "power_in")
 			(uuid "5b4ffe06-2762-4ba3-81de-b2ef4c3d2a79")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Display.3dshapes/WC1602A.wrl"
 			(offset
 				(xyz 0 0 6.8)
@@ -7628,20 +7377,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2179b274-5c4f-48f6-8ffc-55add124578e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3106b4a0-8e94-44a4-8bf3-987a5781fc63")
@@ -7653,7 +7390,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9d29a555-0d53-42ca-a0f9-3a2fe9b9aea1")
@@ -7666,7 +7403,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/edcb9579-6200-4e6e-9cae-a6cafbec8364")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -7866,6 +7603,7 @@
 			)
 			(uuid "2c4a5028-a9fe-497f-be80-3cd523bb8176")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Connector_Wago:Wago_734-134_1x04_P3.50mm_Vertical"
 		(layer "F.Cu")
@@ -7895,19 +7633,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wago:Wago_734-134_1x04_P3.50mm_Vertical"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9c18f803-949f-49f1-b6d9-8a58270e90d4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7945,7 +7671,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/bca0dabd-7d22-4c97-9e93-14dd175952c0")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -8264,6 +7990,7 @@
 			(pintype "passive")
 			(uuid "46378b32-93b6-4c76-a558-173d7705bdb0")
 		)
+		(embedded_fonts no)
 		(model "${KIPRJMOD}/EBWA-04-A.STEP"
 			(offset
 				(xyz 5.3 0 0)
@@ -8304,19 +8031,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6b27f8cb-3262-4f24-a8a9-038690cf4d39")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8354,7 +8069,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/4744e475-dab1-4f97-bee2-6aa4aa726a00")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -8471,7 +8186,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0 90)
 			(size 1.025 1.4)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
 			(net 1 "+3V3")
 			(pintype "passive")
@@ -8480,12 +8195,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0 90)
 			(size 1.025 1.4)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
 			(net 4 "FRAM_SDA")
 			(pintype "passive")
 			(uuid "c35222fe-5b58-4ee7-ad84-8e4c8d869714")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -8526,20 +8242,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c2c1a2f2-6df3-46f2-8f0d-12df6970f3dc")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "677feab6-b7c8-4025-bee7-f4e56aa010ef")
@@ -8551,7 +8255,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "23215fc8-8dde-4ef7-a01f-ba7eb5d76d55")
@@ -8564,7 +8268,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/2bf1688d-aeaa-410b-9755-c2103b72a6bb")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -8764,6 +8468,7 @@
 			)
 			(uuid "28bc907c-eaa3-4990-8360-e36ec08ce384")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
@@ -8789,18 +8494,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6a83e758-d358-412e-abe2-7964ec26688b")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8843,7 +8536,7 @@
 		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm*")
 		(path "/2cd5991d-73e4-4f89-adc9-aaf172b882e7")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -8894,7 +8587,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill solid)
+			(fill yes)
 			(layer "F.SilkS")
 			(uuid "920c8bfd-ac17-411d-aac4-01cf39034527")
 		)
@@ -9002,7 +8695,7 @@
 		(pad "1" smd roundrect
 			(at -2.475 -1.905 180)
 			(size 1.95 0.6)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 21 "unconnected-(U1-A0-Pad1)")
 			(pinfunction "A0")
@@ -9012,7 +8705,7 @@
 		(pad "2" smd roundrect
 			(at -2.475 -0.635 180)
 			(size 1.95 0.6)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 22 "unconnected-(U1-A1-Pad2)")
 			(pinfunction "A1")
@@ -9022,7 +8715,7 @@
 		(pad "3" smd roundrect
 			(at -2.475 0.635 180)
 			(size 1.95 0.6)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 23 "unconnected-(U1-A2-Pad3)")
 			(pinfunction "A2")
@@ -9032,7 +8725,7 @@
 		(pad "4" smd roundrect
 			(at -2.475 1.905 180)
 			(size 1.95 0.6)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 3 "GND")
 			(pinfunction "VSS")
@@ -9042,7 +8735,7 @@
 		(pad "5" smd roundrect
 			(at 2.475 1.905 180)
 			(size 1.95 0.6)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 4 "FRAM_SDA")
 			(pinfunction "SDA")
@@ -9052,7 +8745,7 @@
 		(pad "6" smd roundrect
 			(at 2.475 0.635 180)
 			(size 1.95 0.6)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 5 "FRAM_SCL")
 			(pinfunction "SCL")
@@ -9062,7 +8755,7 @@
 		(pad "7" smd roundrect
 			(at 2.475 -0.635 180)
 			(size 1.95 0.6)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 24 "unconnected-(U1-WP-Pad7)")
 			(pinfunction "WP")
@@ -9072,13 +8765,14 @@
 		(pad "8" smd roundrect
 			(at 2.475 -1.905 180)
 			(size 1.95 0.6)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 1 "+3V3")
 			(pinfunction "VDD")
 			(pintype "power_in")
 			(uuid "af98ae09-783e-4c4e-9119-9001b70d2753")
 		)
+		(embedded_fonts no)
 		(model "${KICAD7_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -9119,19 +8813,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "977ad998-9141-46bb-9d3f-6a57260e2fc3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9157,7 +8839,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/f4d29e7b-c850-4c92-b8fb-4f3e7ae3e94d")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -9357,6 +9039,7 @@
 			)
 			(uuid "f6af0ccd-1931-48ea-8047-506f9bde9866")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -9386,20 +9069,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c7a159d3-c146-4ba2-9b37-6561cdc53916")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3d2f4425-ddbe-4250-ab89-2453f561091d")
@@ -9411,7 +9082,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b00430ba-162f-4a4f-ac71-d6d7a97a4402")
@@ -9424,7 +9095,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Bridged*")
 		(path "/e699f47a-b018-4763-be8d-af3324e09e10")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -9437,7 +9108,7 @@
 				(width 0)
 				(type solid)
 			)
-			(fill solid)
+			(fill yes)
 			(layer "F.Cu")
 			(uuid "2983e8d3-3308-43a9-b1a6-70ae8c16c4e6")
 		)
@@ -9637,15 +9308,16 @@
 			)
 			(uuid "57f252c1-2023-42fa-81bd-e2d36092009b")
 		)
+		(embedded_fonts no)
 	)
-	(footprint "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
 		(uuid "cce2bd0c-9b05-4607-9233-937f1da65a84")
 		(at 77.47 56.515 90)
-		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
-		(tags "net tie solder jumper bridged")
+		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open")
+		(tags "solder jumper open")
 		(property "Reference" "JP5"
-			(at 0.815 -1.87 90)
+			(at 0 -1.8 90)
 			(layer "F.SilkS")
 			(uuid "35d48379-390e-4de3-9546-2bebe66a818d")
 			(effects
@@ -9655,8 +9327,8 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Bridged"
-			(at 0.635 0 90)
+		(property "Value" "SolderJumper_2_Open"
+			(at 0 1.9 90)
 			(layer "F.Fab")
 			(uuid "e4bb7f0f-733b-470f-829e-fb01a98844b0")
 			(effects
@@ -9666,20 +9338,9 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+		(property "Datasheet" "~"
 			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f4f874fb-4719-47fe-bf5c-8730e4ef4834")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2a14a457-fc86-444b-a085-235047deac07")
@@ -9692,6 +9353,7 @@
 		)
 		(property "Description" ""
 			(at 0 0 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0b4ad486-39c5-4296-be61-e99016f3018c")
@@ -9702,24 +9364,22 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SolderJumper*Bridged*")
-		(path "/692896ff-a811-4d11-a34d-bbbe2ec1c347")
-		(sheetname "Root")
+		(property ki_fp_filters "SolderJumper*Open*")
+		(path "/6a729308-2736-44a9-95de-dbcad899444f")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
-		(net_tie_pad_groups "1, 2")
-		(fp_poly
-			(pts
-				(xy 0.25 -0.3) (xy -0.25 -0.3) (xy -0.25 0.3) (xy 0.25 0.3)
-			)
+		(attr exclude_from_pos_files allow_soldermask_bridges)
+		(fp_rect
+			(start -0.15 -0.75)
+			(end 0.15 0.75)
 			(stroke
 				(width 0)
-				(type solid)
+				(type default)
 			)
-			(fill solid)
-			(layer "F.Cu")
-			(uuid "0c92a227-b31d-4b6e-8da0-9f7c203e913e")
+			(fill yes)
+			(layer "F.Mask")
+			(uuid "9dd0ee5e-d3b0-4d8d-b27c-47c6d7436822")
 		)
 		(fp_line
 			(start -0.7 -1)
@@ -9729,7 +9389,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "9ba6d8d6-955a-4572-878c-59a24e3bb6ea")
+			(uuid "74906829-bbc2-4d29-804e-4b3650350a30")
 		)
 		(fp_line
 			(start 1.4 -0.3)
@@ -9739,7 +9399,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "b6c426c3-1ccc-459e-8e7e-94e423b4663c")
+			(uuid "e3ce3fc7-760f-4d11-9bb5-4a4e3c55985c")
 		)
 		(fp_line
 			(start -1.4 0.3)
@@ -9749,7 +9409,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "9cb07f92-5987-41eb-92e6-21dafa0974f1")
+			(uuid "2d857fdd-4cea-4c29-bd3a-a7a8c83ed063")
 		)
 		(fp_line
 			(start 0.7 1)
@@ -9759,7 +9419,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "ebd05abc-2a55-43c5-afbc-bb65f41a2748")
+			(uuid "0b41dcd9-b455-44cf-b420-4a23e44463b9")
 		)
 		(fp_arc
 			(start 0.7 -1)
@@ -9770,7 +9430,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "7f3f9581-328d-48ca-83a0-4f589a8b0793")
+			(uuid "96d3d00f-414a-418b-ad4f-631aa4e1e501")
 		)
 		(fp_arc
 			(start -1.4 -0.3)
@@ -9781,7 +9441,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "4ca63fe7-4854-4450-8d0e-2d0e4a7237f7")
+			(uuid "53bb289d-20dd-4f6f-bf45-94deaaadcc36")
 		)
 		(fp_arc
 			(start 1.4 0.3)
@@ -9792,7 +9452,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "a642fba4-d739-4dda-86fb-fb943267e769")
+			(uuid "6f5bc20c-dfff-4c92-9b8a-9a710f2d36c7")
 		)
 		(fp_arc
 			(start -0.7 1)
@@ -9803,7 +9463,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "090b1682-5e5f-4801-8a65-6754074586c6")
+			(uuid "cee8a97e-5f59-49b9-85a8-b917b7f61ade")
 		)
 		(fp_line
 			(start -1.65 -1.25)
@@ -9813,7 +9473,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "2583874e-c0b9-4883-8fad-e07740e8ac6b")
+			(uuid "63a66be5-4c33-4bee-b0c9-7476c5ffabb8")
 		)
 		(fp_line
 			(start -1.65 -1.25)
@@ -9823,7 +9483,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "ff8301ee-a44e-410f-a5df-fb9b250418cb")
+			(uuid "1a43c146-ba8c-47f7-8f52-59caedabac2a")
 		)
 		(fp_line
 			(start 1.65 1.25)
@@ -9833,7 +9493,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "8921616f-1eba-4c7d-bd67-da2d9c94d525")
+			(uuid "76940307-3e6b-4ed5-8836-f7717573c0bf")
 		)
 		(fp_line
 			(start 1.65 1.25)
@@ -9843,7 +9503,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "9ff2a0a9-66ab-47ea-b37f-c987f4243127")
+			(uuid "78b97e29-7190-4277-b3d4-42e51caae475")
 		)
 		(pad "1" smd custom
 			(at -0.65 0 90)
@@ -9917,6 +9577,7 @@
 			)
 			(uuid "30d4f9c2-0088-487d-82d3-f684c9864417")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Connector_Wago:Wago_734-134_1x04_P3.50mm_Vertical"
 		(layer "F.Cu")
@@ -9946,20 +9607,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wago:Wago_734-134_1x04_P3.50mm_Vertical"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3ec9d76d-2ed8-448c-b45e-80e9b98b3e30")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0030be90-b03b-42bd-917b-3089ad202af9")
@@ -9971,7 +9620,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f745f211-9992-44b7-856a-40afe7fe34d9")
@@ -9996,7 +9645,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/6ab08a3b-0280-45d9-9c73-dd8ae4c31e83")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -10367,6 +10016,7 @@
 			(pintype "passive")
 			(uuid "0ad69802-0c08-4d91-b0b4-0c69faf6adfd")
 		)
+		(embedded_fonts no)
 		(model "${KIPRJMOD}/EBWA-04-A.STEP"
 			(offset
 				(xyz 5.3 0 0)
@@ -10407,19 +10057,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wago:Wago_734-134_1x04_P3.50mm_Vertical"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c217814e-0c2f-473f-acb2-6dfc3da17153")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10457,7 +10095,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/3a38061d-d622-4ef2-8ebf-8b771f73c511")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -10776,6 +10414,7 @@
 			(pintype "passive")
 			(uuid "16333c02-bf3f-48ab-a5e6-6ca5378d0540")
 		)
+		(embedded_fonts no)
 		(model "${KIPRJMOD}/EBWA-04-A.STEP"
 			(offset
 				(xyz 5.3 0 0)
@@ -10816,20 +10455,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "435d5250-f2fe-4e5e-8d45-a6b96bfffa3f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e31f4718-9429-4361-87c9-56ba367a8427")
@@ -10841,7 +10468,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c80bf522-c1fb-496d-b3f6-c77f5b862654")
@@ -10854,7 +10481,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Bridged*")
 		(path "/634bc610-cdad-4407-94bb-d27f00863412")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -10867,7 +10494,7 @@
 				(width 0)
 				(type solid)
 			)
-			(fill solid)
+			(fill yes)
 			(layer "F.Cu")
 			(uuid "8fceee22-4745-4a3c-abf4-834a618fe2f3")
 		)
@@ -11067,6 +10694,7 @@
 			)
 			(uuid "3f5cf10e-098e-4a5d-9d4c-8b0333dc327a")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -11097,19 +10725,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "73bcc772-89c6-4a85-b405-f2e987970395")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11135,7 +10751,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/1adf9fdc-3dc5-42a1-aa15-086e2dbba6a0")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -11335,6 +10951,7 @@
 			)
 			(uuid "148e13d5-7c53-4479-bbf7-3cffc980ecc8")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Buzzer_Beeper:Indicator_PUI_AI-1440-TWT-24V-2-R"
 		(layer "F.Cu")
@@ -11364,19 +10981,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Buzzer_Beeper:Indicator_PUI_AI-1440-TWT-24V-2-R"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "14bd07fa-9ee6-49ba-b2cb-4b498db20b7d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11413,7 +11018,7 @@
 			)
 		)
 		(path "/38559a7e-35ff-4a17-9e25-de14eefdba7e")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_arc
@@ -11434,7 +11039,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "ec1ee811-347a-41c5-bfc9-b545f4f37043")
 		)
@@ -11445,7 +11050,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.Fab")
 			(uuid "6bd55eb1-ec5a-4624-8bc8-89e1bf998f54")
 		)
@@ -11483,6 +11088,7 @@
 			(pintype "input")
 			(uuid "ca82d5bf-e41e-43c0-b082-731a80fe75d7")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Buzzer_Beeper.3dshapes/Indicator_PUI_AI-1440-TWT-24V-2-R.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -11523,20 +11129,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wago:Wago_734-132_1x02_P3.50mm_Vertical"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "10cb0d31-113e-4eab-9294-397dc3ad405b")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5892fa3d-63e1-45cc-a1da-bd3b8706221e")
@@ -11548,7 +11142,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c2407c40-1bad-4744-9616-b13f175785cc")
@@ -11573,7 +11167,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/53bd9796-59ae-4072-97c4-f91de147ea99")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -11896,6 +11490,7 @@
 			(pintype "passive")
 			(uuid "0d7844db-b320-41a2-8863-0ffd54cadbcd")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Connector_Wago.3dshapes/Wago_734-132_1x02_P3.50mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -11926,7 +11521,7 @@
 		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open")
 		(tags "solder jumper open")
 		(property "Reference" "JP26"
-			(at -1.532 4.55 -90)
+			(at -1.532 4.55 270)
 			(layer "F.SilkS")
 			(uuid "121af6af-d961-4650-b3d3-5cba0e1f9853")
 			(effects
@@ -11948,20 +11543,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6603da28-23ee-41ea-bc03-b39b8506bde3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "34f4e843-07d1-4e25-aa48-ac10ccd285d5")
@@ -11973,7 +11556,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "720cacc7-3c3e-4795-b37d-43d30d1ffdb6")
@@ -11986,7 +11569,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/eb7939cd-de90-4839-92e1-4cf83d4ac882")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -12186,6 +11769,7 @@
 			)
 			(uuid "ffb252a8-c0e4-4358-a269-0b27e5f99736")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -12216,19 +11800,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "40b912f8-5ce2-4d3c-89e6-3094df98849e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12254,7 +11826,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/e389b847-9f30-4736-abbe-292369fa08d9")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -12454,13 +12026,14 @@
 			)
 			(uuid "a03ddc4c-f3bc-4642-a152-2ba139979f1a")
 		)
+		(embedded_fonts no)
 	)
-	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+	(footprint "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
 		(uuid "fd0f05e3-0a1a-4980-a40d-447528882c65")
 		(at 123.19 56.515 90)
-		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open")
-		(tags "solder jumper open")
+		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
+		(tags "net tie solder jumper bridged")
 		(property "Reference" "JP7"
 			(at 0 -1.8 90)
 			(layer "F.SilkS")
@@ -12472,8 +12045,8 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Open"
-			(at -0.175 0.115 90)
+		(property "Value" "SolderJumper_2_Bridged"
+			(at 0 1.9 90)
 			(layer "F.Fab")
 			(uuid "135311f9-7e05-480c-9339-692502f8d30c")
 			(effects
@@ -12483,20 +12056,9 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Datasheet" "~"
 			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dbbd02bb-fadb-427a-b6db-d428139d79d3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3ca1aee2-7076-4bf5-937f-351ebc48a273")
@@ -12509,6 +12071,7 @@
 		)
 		(property "Description" ""
 			(at 0 0 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0aedbce5-63d9-4a9f-8349-e8ef8551b8ca")
@@ -12519,12 +12082,36 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SolderJumper*Open*")
-		(path "/6a729308-2736-44a9-95de-dbcad899444f")
-		(sheetname "Root")
+		(property ki_fp_filters "SolderJumper*Bridged*")
+		(path "/692896ff-a811-4d11-a34d-bbbe2ec1c347")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files allow_soldermask_bridges)
+		(net_tie_pad_groups "1, 2")
+		(fp_poly
+			(pts
+				(xy 0.25 -0.3) (xy -0.25 -0.3) (xy -0.25 0.3) (xy 0.25 0.3)
+			)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.Cu")
+			(uuid "c79d81cb-a83b-48a2-9bb9-bc6b01149b6d")
+		)
+		(fp_rect
+			(start -0.15 -0.75)
+			(end 0.15 0.75)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Mask")
+			(uuid "5b92f08c-2d8f-4e5b-a72b-6135b7bbf82b")
+		)
 		(fp_line
 			(start -0.7 -1)
 			(end 0.7 -1)
@@ -12533,7 +12120,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "fc43d2c7-3f03-4ffe-be36-faedddcc8505")
+			(uuid "cbc41895-2363-46c3-b550-0803fc8d052f")
 		)
 		(fp_line
 			(start 1.4 -0.3)
@@ -12543,7 +12130,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "ea7c42e7-0d65-4f1d-9edc-537cf29cf2b3")
+			(uuid "991f181c-5a22-45c8-9941-b8d51c09b21f")
 		)
 		(fp_line
 			(start -1.4 0.3)
@@ -12553,7 +12140,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "a5c68341-5506-4c45-91cd-68d2783875fe")
+			(uuid "b17bd40a-cf61-49e1-bab5-147d3d08a511")
 		)
 		(fp_line
 			(start 0.7 1)
@@ -12563,7 +12150,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "b0405c0a-86a1-4823-9459-898b3c9deecb")
+			(uuid "2496b355-5c37-4360-8c60-8093c321d41d")
 		)
 		(fp_arc
 			(start 0.7 -1)
@@ -12574,7 +12161,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "f1a86a2d-72a0-4f6b-a22a-7f0b9c5f193e")
+			(uuid "8c05cd20-ab3c-466d-884d-7b6f713b64bb")
 		)
 		(fp_arc
 			(start -1.4 -0.3)
@@ -12585,7 +12172,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "83353e92-77e3-40bf-b700-bc3d476a7555")
+			(uuid "3adea6b7-88b9-47e8-afe8-463f5bd03a5b")
 		)
 		(fp_arc
 			(start 1.4 0.3)
@@ -12596,7 +12183,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "45209c85-c56c-4c19-84de-b13e3ae31f31")
+			(uuid "f79d2976-27e5-4eac-a894-98ebba4e7313")
 		)
 		(fp_arc
 			(start -0.7 1)
@@ -12607,7 +12194,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "6b380b5f-2dc4-4a47-a687-1023f3b1d585")
+			(uuid "515f7a9a-3926-465b-a9ee-6933eb3fda98")
 		)
 		(fp_line
 			(start -1.65 -1.25)
@@ -12617,7 +12204,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "192f1c70-8f03-4aa3-bfe5-952dd713e5c2")
+			(uuid "93154b88-85bc-4de0-ac3f-3eb750d65263")
 		)
 		(fp_line
 			(start -1.65 -1.25)
@@ -12627,7 +12214,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "08985451-2658-4329-90ca-5be57b799e16")
+			(uuid "95900d4e-87cd-4351-b680-1045b4df8415")
 		)
 		(fp_line
 			(start 1.65 1.25)
@@ -12637,7 +12224,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "e610f43f-af9d-47db-8528-1de24dff5db0")
+			(uuid "052c5d7b-9529-4fe3-87a3-2e4f96a48b15")
 		)
 		(fp_line
 			(start 1.65 1.25)
@@ -12647,7 +12234,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "00b8ad5a-4668-4f18-9de6-e2b189b3aa2e")
+			(uuid "4085d58b-8898-4a23-9bcb-a22b43879a02")
 		)
 		(pad "1" smd custom
 			(at -0.65 0 90)
@@ -12721,6 +12308,7 @@
 			)
 			(uuid "dca59cc8-4839-4788-8925-a61f91b6d402")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Converter_DCDC:Converter_DCDC_Murata_OKI-78SR_Vertical"
 		(layer "F.Cu")
@@ -12746,18 +12334,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Converter_DCDC:Converter_DCDC_Murata_OKI-78SR_Vertical"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b58a4e44-de82-46a5-983e-e1982e0319c4")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12800,7 +12376,7 @@
 		)
 		(property ki_fp_filters "Converter*DCDC*Murata*OKI*78SR*Vertical*")
 		(path "/4059b979-c2fd-46d9-8857-84843238b2c8")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole exclude_from_bom dnp)
 		(fp_line
@@ -13196,6 +12772,7 @@
 			(pintype "power_out")
 			(uuid "0fb133ce-1a99-4ae2-80b2-8ae60f55bb36")
 		)
+		(embedded_fonts no)
 		(model ":KICAD7_3DMODEL_DIR:Converter_DCDC.3dshapes/Converter_DCDC_RECOM_R-78E-0.5_THT.step"
 			(offset
 				(xyz 0 0 0)
@@ -13237,19 +12814,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "29367ef0-fb97-4478-8db3-ee4cded28257")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13275,7 +12840,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/d89ff1d8-7e74-45a2-b6f6-3747aa327df1")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -13475,6 +13040,7 @@
 			)
 			(uuid "0b4fef01-3afc-424d-8686-dc2c2cb111ae")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
@@ -13504,19 +13070,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5cde12e1-2f36-4aec-9f79-730aadc5ea44")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13554,7 +13108,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/4c90ac8b-8af3-4c55-9990-131fc6b39beb")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -13671,7 +13225,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0 90)
 			(size 1.025 1.4)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
 			(net 1 "+3V3")
 			(pintype "passive")
@@ -13680,12 +13234,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0 90)
 			(size 1.025 1.4)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
 			(net 5 "FRAM_SCL")
 			(pintype "passive")
 			(uuid "abd60e91-7ad6-411f-864f-2965b5471896")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -13727,18 +13282,6 @@
 				)
 			)
 		)
-		(property "Footprint" "HFV:occkic_ESP-WROOM-32"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7e5f5d69-8e39-47d8-822b-8238f89dd6c0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -13776,7 +13319,7 @@
 			)
 		)
 		(path "/b74c3e66-b00b-40d1-ad70-7f01df053e44")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -13906,7 +13449,7 @@
 				(width 0.12)
 				(type default)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.SilkS")
 			(uuid "a654079f-b4eb-4c0e-8fd1-9e9e5bb17ade")
 		)
@@ -13917,7 +13460,7 @@
 				(width 0.12)
 				(type default)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.SilkS")
 			(uuid "533b252b-6701-4247-8b74-e04abfaab5ef")
 		)
@@ -13928,7 +13471,7 @@
 				(width 0.12)
 				(type default)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.SilkS")
 			(uuid "c375970a-c8d9-4208-ad6e-bc0e069c5e1d")
 		)
@@ -13939,7 +13482,7 @@
 				(width 0.12)
 				(type default)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.SilkS")
 			(uuid "67046c04-ae23-43a6-b2ea-f51b62c0404d")
 		)
@@ -14582,6 +14125,7 @@
 			(pintype "bidirectional+no_connect")
 			(uuid "b987fa1c-9f29-4859-8055-aa0d6c932fa1")
 		)
+		(embedded_fonts no)
 		(model "${KIPRJMOD}/ESP32Wroom4.STEP"
 			(offset
 				(xyz -916.08 123.04 -462.6)
@@ -14646,19 +14190,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d8b09d36-39a1-46b6-a3a6-5ce061ab5dad")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -14697,7 +14229,7 @@
 		)
 		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
 		(path "/8f0acc5a-aa81-452f-b70c-ab1af63177cd")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -14884,6 +14416,7 @@
 			(pintype "passive")
 			(uuid "1873a5e8-6a34-4be9-8533-5191dd2cb65f")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -14926,19 +14459,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "58a12882-ebb6-4c54-855e-44103e01badc")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -14977,7 +14498,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/c3135e0f-1753-4a31-9ede-fb5eb7a85536")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -15095,7 +14616,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 29 "+12V")
 			(pintype "passive")
@@ -15104,12 +14625,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 42 "Net-(D2-K)")
 			(pintype "passive")
 			(uuid "72ba46e2-0ac9-43dc-83ba-97c585cac825")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -15152,20 +14674,8 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f5041a23-75a3-4925-8b77-c7e23b0adf9f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1e4966af-fa70-4f3a-b672-7bf3af46da75")
@@ -15177,7 +14687,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "16039731-ca7c-4293-b56d-6510c64cd4f6")
@@ -15203,7 +14713,7 @@
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/ce134cb4-845e-47c6-83f9-39498d5799df")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -15391,7 +14901,7 @@
 		(pad "1" smd roundrect
 			(at -1.05 0 270)
 			(size 0.6 0.45)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 29 "+12V")
 			(pinfunction "K")
@@ -15401,13 +14911,14 @@
 		(pad "2" smd roundrect
 			(at 1.05 0 270)
 			(size 0.6 0.45)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 43 "Net-(D3-A)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "c268ed04-d14f-498a-b853-af73d616d6de")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -15450,20 +14961,8 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-7343-15_Kemet-W"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b07dca09-f5a2-44d6-8936-ef279f526577")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f1afdb06-ea71-44ce-8cdc-d1fd1e6e37d8")
@@ -15475,7 +14974,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cedcb6c8-afae-4b51-bd81-ec44bc815e88")
@@ -15501,7 +15000,7 @@
 		)
 		(property ki_fp_filters "CP_*")
 		(path "/245281aa-6352-4813-8fbe-4fd0790517ac")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -15639,7 +15138,7 @@
 		(pad "1" smd roundrect
 			(at -3.1125 0 270)
 			(size 2.075 2.55)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.120482)
 			(net 2 "+5V")
 			(pintype "passive")
@@ -15648,12 +15147,13 @@
 		(pad "2" smd roundrect
 			(at 3.1125 0 270)
 			(size 2.075 2.55)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.120482)
 			(net 3 "GND")
 			(pintype "passive")
 			(uuid "889b6b44-2e03-4875-bcb9-cc61d8887f2d")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-15_Kemet-W.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -15696,19 +15196,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0db0fe20-d054-43ee-bfdb-6c73f9e6ae87")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15747,7 +15235,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5bb59c74-af06-4202-b9c6-6b488de52298")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -15865,7 +15353,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 71 "Net-(R10-Pad1)")
 			(pintype "passive")
@@ -15874,12 +15362,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 3 "GND")
 			(pintype "passive")
 			(uuid "5c53ce86-cd57-4fa6-a7a3-73b41dc6e2eb")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -15922,19 +15411,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0ecac6d1-35d7-4ac3-ae58-ce3a29261edd")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15973,7 +15450,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/bbc4990b-7c78-4750-bfe0-3bd79e29a5b2")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -16091,7 +15568,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 51 "Net-(JP14-B)")
 			(pintype "passive")
@@ -16100,12 +15577,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 52 "Sensor-Lock")
 			(pintype "passive")
 			(uuid "322cc31f-8df2-4cb7-ae5d-0179a93eec5d")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -16148,19 +15626,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4c13bb99-06b5-4702-b4a0-c0dc1e04ad44")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16186,7 +15652,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/d81a641a-91b2-4fcb-b521-0167def56c39")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -16304,7 +15770,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0 90)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 2 "+5V")
 			(pintype "passive")
@@ -16313,12 +15779,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0 90)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 88 "Net-(Q6-C)")
 			(pintype "passive")
 			(uuid "fbc3ea9f-f329-44fa-a55b-70b718c5421a")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -16361,19 +15828,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4909dd5d-89fe-4ceb-9ed0-30609973be71")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16411,7 +15866,7 @@
 			)
 		)
 		(path "/8f951432-46c3-4cf6-8a20-0c42f4b87e7b")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -16462,7 +15917,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill solid)
+			(fill yes)
 			(layer "B.SilkS")
 			(uuid "64a702e3-0183-4f3b-b086-3dfa41dc2dfd")
 		)
@@ -16571,7 +16026,7 @@
 		(pad "1" smd roundrect
 			(at -1.1375 0.95 90)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 44 "Unlock")
 			(pinfunction "G")
@@ -16581,7 +16036,7 @@
 		(pad "2" smd roundrect
 			(at -1.1375 -0.95 90)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 3 "GND")
 			(pinfunction "S")
@@ -16591,13 +16046,14 @@
 		(pad "3" smd roundrect
 			(at 1.1375 0 90)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 42 "Net-(D2-K)")
 			(pinfunction "D")
 			(pintype "passive")
 			(uuid "92d7c12b-6d57-4bd2-bd42-ab2051c9bd0f")
 		)
+		(embedded_fonts no)
 		(model "${KICAD7_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-3.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -16640,19 +16096,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "17dea70d-8ed6-4f95-aa5d-da6b5c8240bb")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -16691,7 +16135,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/fa4270b2-3f4d-4dc9-aed2-c43b4731e5ff")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -16809,7 +16253,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 48 "Net-(Q3-D)")
 			(pintype "passive")
@@ -16818,12 +16262,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 45 "LED_R-")
 			(pintype "passive")
 			(uuid "f146cf49-4bb2-4561-b28a-77d0ad2d69b8")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -16866,20 +16311,8 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-7343-15_Kemet-W"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "794d6b4d-9042-4dd1-8e30-f767cfd281d1")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c527b40b-20d9-4d94-952c-31b9380af5f8")
@@ -16891,7 +16324,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fb99dd20-b778-4a05-85cb-b9618ab223cc")
@@ -16917,7 +16350,7 @@
 		)
 		(property ki_fp_filters "CP_*")
 		(path "/461a6250-c8a5-4c4c-ad50-8ac3b8df8775")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd exclude_from_bom dnp)
 		(fp_line
@@ -17055,7 +16488,7 @@
 		(pad "1" smd roundrect
 			(at -3.1125 0 270)
 			(size 2.075 2.55)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.120482)
 			(net 1 "+3V3")
 			(pintype "passive")
@@ -17064,12 +16497,13 @@
 		(pad "2" smd roundrect
 			(at 3.1125 0 270)
 			(size 2.075 2.55)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.120482)
 			(net 3 "GND")
 			(pintype "passive")
 			(uuid "8c983ce6-43bb-4b3f-9a45-9c35399daaf9")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-15_Kemet-W.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -17112,19 +16546,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e34de0ae-5812-4e53-a8e8-50ef67150657")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -17163,7 +16585,7 @@
 		)
 		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
 		(path "/eaf0b3c5-e8c7-4b82-9d2a-4a88f749f1d4")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -17350,6 +16772,7 @@
 			(pintype "passive")
 			(uuid "236466ec-4b0f-4093-b59d-3ffe5cc2f546")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -17392,19 +16815,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4d50e08e-c628-4306-9c7f-93d2db8a6693")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -17442,7 +16853,7 @@
 			)
 		)
 		(path "/386dd75b-3180-4d33-bc81-b2eee107231d")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -17493,7 +16904,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill solid)
+			(fill yes)
 			(layer "B.SilkS")
 			(uuid "587b5ad5-1648-4295-8704-7fb305a0e583")
 		)
@@ -17602,7 +17013,7 @@
 		(pad "1" smd roundrect
 			(at -1.1375 0.95 180)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 47 "LED-Red")
 			(pinfunction "G")
@@ -17612,7 +17023,7 @@
 		(pad "2" smd roundrect
 			(at -1.1375 -0.95 180)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 3 "GND")
 			(pinfunction "S")
@@ -17622,13 +17033,14 @@
 		(pad "3" smd roundrect
 			(at 1.1375 0 180)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 48 "Net-(Q3-D)")
 			(pinfunction "D")
 			(pintype "passive")
 			(uuid "ccfcd72e-194b-4344-b3cf-581c680908e8")
 		)
+		(embedded_fonts no)
 		(model "${KICAD7_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-3.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -17671,19 +17083,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "15487643-0f1f-4cd6-a48c-fbc2070b763a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -17709,7 +17109,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/6840bf78-5ea3-468d-9b22-032a13141c28")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -17827,7 +17227,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 90 "Buzzer")
 			(pintype "passive")
@@ -17836,12 +17236,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 89 "Net-(Q6-B)")
 			(pintype "passive")
 			(uuid "f85449f3-2322-474a-97d1-72a3b6ca15e7")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -17884,19 +17285,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0385375d-fe6a-47b0-be33-79318b9e0f9e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -17934,7 +17323,7 @@
 			)
 		)
 		(path "/7a5c18d1-964e-4217-abb2-a12b2863bf0e")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -17985,7 +17374,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill solid)
+			(fill yes)
 			(layer "B.SilkS")
 			(uuid "a03d9a45-f000-4ed7-9155-a6dc349e1380")
 		)
@@ -18094,7 +17483,7 @@
 		(pad "1" smd roundrect
 			(at -1.1375 0.95 180)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 49 "LED-Green")
 			(pinfunction "G")
@@ -18104,7 +17493,7 @@
 		(pad "2" smd roundrect
 			(at -1.1375 -0.95 180)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 3 "GND")
 			(pinfunction "S")
@@ -18114,13 +17503,14 @@
 		(pad "3" smd roundrect
 			(at 1.1375 0 180)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 50 "Net-(Q4-D)")
 			(pinfunction "D")
 			(pintype "passive")
 			(uuid "d46bad7a-44bc-4746-8bbd-7156422ab213")
 		)
+		(embedded_fonts no)
 		(model "${KICAD7_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-3.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -18163,19 +17553,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5b9ae41a-ca3d-45c8-9364-ab5f406239c5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18201,7 +17579,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Bridged*")
 		(path "/79f443ac-71bf-4b02-b345-13efc09658e5")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -18214,7 +17592,7 @@
 				(width 0)
 				(type solid)
 			)
-			(fill solid)
+			(fill yes)
 			(layer "B.Cu")
 			(uuid "63c74337-bd58-4fc8-9bcd-fef45cb99eb4")
 		)
@@ -18414,6 +17792,7 @@
 			)
 			(uuid "991cd583-6054-4130-a61c-dfcf98e65f53")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Capacitor_Tantalum_SMD:CP_EIA-7343-15_Kemet-W"
 		(layer "B.Cu")
@@ -18445,20 +17824,8 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-7343-15_Kemet-W"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "30501453-fcef-475f-b73a-7557d4c99e8c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7972a632-c44c-41ac-8e04-6875d056d576")
@@ -18470,7 +17837,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "660b4344-9cd6-4c26-9a7d-1638c8a0d9a8")
@@ -18496,7 +17863,7 @@
 		)
 		(property ki_fp_filters "CP_*")
 		(path "/17d56d76-3c8a-4b31-8249-30f75613d316")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -18634,7 +18001,7 @@
 		(pad "1" smd roundrect
 			(at -3.1125 0 270)
 			(size 2.075 2.55)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.120482)
 			(net 29 "+12V")
 			(pintype "passive")
@@ -18643,12 +18010,13 @@
 		(pad "2" smd roundrect
 			(at 3.1125 0 270)
 			(size 2.075 2.55)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.120482)
 			(net 3 "GND")
 			(pintype "passive")
 			(uuid "b07cf4f3-bc22-43c3-a522-1c1b489dc4a0")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-15_Kemet-W.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -18691,19 +18059,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c9604353-636a-4d98-a861-09b326e505c3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18729,7 +18085,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/415b80ad-487f-4b50-b8c3-93391f042bbf")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -18929,6 +18285,7 @@
 			)
 			(uuid "dc9d00ca-69a5-484b-a1ee-6fdbd15e8b57")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "B.Cu")
@@ -18960,19 +18317,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3235c8bb-fffd-467e-b0f0-06dd684ddf6a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19011,7 +18356,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/2277a912-55ca-4720-b56c-bb9985c9aad2")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -19129,7 +18474,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 26 "Net-(U5-D1{slash}TX)")
 			(pintype "passive")
@@ -19138,12 +18483,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 19 "Net-(JP2-B)")
 			(pintype "passive")
 			(uuid "4aeaeffa-4545-4e56-84f5-eff6ac10611c")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -19175,7 +18521,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Bridged"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "B.Fab")
 			(uuid "dffa766b-f846-4ba1-8cc8-596574544c9e")
 			(effects
@@ -19186,20 +18532,8 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9b86d8d3-9db3-40ec-a0c3-5cd63ba1f569")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0bdf891f-9c05-4bda-b106-f68f58168791")
@@ -19211,7 +18545,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bacfd5b5-3399-4a41-a86d-c5d5a4d5463b")
@@ -19224,7 +18558,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Bridged*")
 		(path "/0b4f8a0c-2cc5-49b8-87bf-f341337917e2")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -19237,7 +18571,7 @@
 				(width 0)
 				(type solid)
 			)
-			(fill solid)
+			(fill yes)
 			(layer "B.Cu")
 			(uuid "5d550bc9-c34a-43c4-b727-9ec0fdcec0c9")
 		)
@@ -19437,6 +18771,7 @@
 			)
 			(uuid "49bca98a-9bdc-4dde-b5fc-a14fe0d3f830")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Module:Arduino_UNO_R3"
 		(layer "B.Cu")
@@ -19466,18 +18801,6 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
-			)
-		)
-		(property "Footprint" "Module:Arduino_UNO_R3"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8014af15-8615-4c7d-bfe2-b6ba1b69df18")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
 			)
 		)
 		(property "Datasheet" "https://www.arduino.cc/en/Main/arduinoBoardUno"
@@ -19519,7 +18842,7 @@
 		)
 		(property ki_fp_filters "Arduino*UNO*R3*")
 		(path "/b0dd9a41-ba88-4775-bf4d-13edc905f324")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -20395,6 +19718,7 @@
 			(pintype "bidirectional+no_connect")
 			(uuid "d157aa47-93bc-4670-a236-45a5a36d2b92")
 		)
+		(embedded_fonts no)
 		(model "${KIPRJMOD}/Arduino UNO/ARDUINO-UNO_20.step"
 			(offset
 				(xyz -28 2.5 11)
@@ -20492,19 +19816,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "889ccb6d-2478-4f05-b47a-0a1a5ac254df")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -20543,7 +19855,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/da142da4-2741-4048-88b1-2348d837e670")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -20661,7 +19973,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 19 "Net-(JP2-B)")
 			(pintype "passive")
@@ -20670,12 +19982,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 71 "Net-(R10-Pad1)")
 			(pintype "passive")
 			(uuid "c1d420ed-1eb1-42b3-ad01-aaab27574bca")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -20718,19 +20031,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d8ee2051-e600-4034-a6ea-299ff58eadc7")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -20769,7 +20070,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/19b981ef-59ad-454c-b49b-af8143aef1e4")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -20887,7 +20188,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 50 "Net-(Q4-D)")
 			(pintype "passive")
@@ -20896,12 +20197,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 46 "LED_G-")
 			(pintype "passive")
 			(uuid "96cab71b-f693-4ed1-b601-26ea76df0d0a")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -20944,18 +20246,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dc28b7f8-29de-477c-93b7-86b9a71f14d8")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/bzt52b2v4.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -20995,7 +20285,7 @@
 		)
 		(property ki_fp_filters "D?SOD?123F*")
 		(path "/f7deee6b-9751-4c9b-8c21-43ee88439ce8")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -21193,7 +20483,7 @@
 		(pad "1" smd roundrect
 			(at -1.4 0)
 			(size 1.1 1.1)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2272727273)
 			(net 42 "Net-(D2-K)")
 			(pinfunction "K")
@@ -21203,13 +20493,14 @@
 		(pad "2" smd roundrect
 			(at 1.4 0)
 			(size 1.1 1.1)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2272727273)
 			(net 3 "GND")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "53a24fbf-9c1a-4088-b8f8-cf143f15d0c6")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123F.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -21252,19 +20543,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1f4791b6-e1db-4d3d-a443-c2a23a457acb")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21290,7 +20569,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/3c7cb030-ef73-4bd0-ba56-43256b3e5e83")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -21490,6 +20769,7 @@
 			)
 			(uuid "dd8174f0-ca4a-48fc-be5a-7e922e1d446a")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
@@ -21521,20 +20801,8 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 0 0 -90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cd115c79-b62d-4327-9b53-c2ca2f65777a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 -90)
+		(property "Datasheet" "~"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7e105e08-4281-42b1-97d9-5dce56348489")
@@ -21546,7 +20814,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e3b1e534-5aea-462d-a107-dbbc068ca732")
@@ -21571,7 +20839,7 @@
 			)
 		)
 		(path "/43d8bc94-790c-46cb-9908-ff3cd186474e")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -21622,7 +20890,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill solid)
+			(fill yes)
 			(layer "B.SilkS")
 			(uuid "c0c5c0e4-5728-4afb-9a45-1fd747cb22b6")
 		)
@@ -21731,7 +20999,7 @@
 		(pad "1" smd roundrect
 			(at -0.9375 0.95 270)
 			(size 1.475 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 89 "Net-(Q6-B)")
 			(pinfunction "B")
@@ -21741,7 +21009,7 @@
 		(pad "2" smd roundrect
 			(at -0.9375 -0.95 270)
 			(size 1.475 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 3 "GND")
 			(pinfunction "E")
@@ -21751,13 +21019,14 @@
 		(pad "3" smd roundrect
 			(at 0.9375 0 270)
 			(size 1.475 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 88 "Net-(Q6-C)")
 			(pinfunction "C")
 			(pintype "passive")
 			(uuid "149a38d3-ee7d-4d40-b247-4250602bd788")
 		)
+		(embedded_fonts no)
 		(model "${KICAD7_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -21800,19 +21069,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c0cbcb41-8bc8-49c4-b545-467d27f0eaa7")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21838,7 +21095,7 @@
 		)
 		(property ki_fp_filters "SolderJumper*Bridged*")
 		(path "/5459e9e2-7bb4-41b7-92c4-c955c3f61eb6")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
@@ -21851,7 +21108,7 @@
 				(width 0)
 				(type solid)
 			)
-			(fill solid)
+			(fill yes)
 			(layer "B.Cu")
 			(uuid "0076220a-915d-4526-bb29-e9346d418f15")
 		)
@@ -22051,6 +21308,7 @@
 			)
 			(uuid "374ca5e3-0820-487b-9fed-22b8562377d5")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Package_TO_SOT_SMD:SOT-23-3"
 		(layer "B.Cu")
@@ -22082,19 +21340,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a27d1347-ce5e-4072-b29f-d7d851e09fdc")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22132,7 +21378,7 @@
 			)
 		)
 		(path "/6f0ea023-91f8-45d1-a24d-b05c0a1b96a1")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -22183,7 +21429,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill solid)
+			(fill yes)
 			(layer "B.SilkS")
 			(uuid "96cde8a4-c9ae-496b-b1fa-86edc37f03b4")
 		)
@@ -22292,7 +21538,7 @@
 		(pad "1" smd roundrect
 			(at -1.1375 0.95 90)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 42 "Net-(D2-K)")
 			(pinfunction "G")
@@ -22302,7 +21548,7 @@
 		(pad "2" smd roundrect
 			(at -1.1375 -0.95 90)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 3 "GND")
 			(pinfunction "S")
@@ -22312,13 +21558,14 @@
 		(pad "3" smd roundrect
 			(at 1.1375 0 90)
 			(size 1.325 0.6)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net 43 "Net-(D3-A)")
 			(pinfunction "D")
 			(pintype "passive")
 			(uuid "eb12a1a7-7dc9-4b80-8ac5-7ac5c1657a8b")
 		)
+		(embedded_fonts no)
 		(model "${KICAD7_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-3.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -22361,19 +21608,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8c21a98e-037b-48f5-8e3a-5908b5d3721b")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -22412,7 +21647,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/0daa08bc-77fc-4a3d-9f24-95d50d6b5f61")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "hfv-doorkey.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -22530,7 +21765,7 @@
 		(pad "1" smd roundrect
 			(at -0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 53 "Net-(JP12-B)")
 			(pintype "passive")
@@ -22539,12 +21774,13 @@
 		(pad "2" smd roundrect
 			(at 0.9125 0 180)
 			(size 1.025 1.4)
-			(layers "B.Cu" "B.Paste" "B.Mask")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.243902)
 			(net 54 "Sensor-Door")
 			(pintype "passive")
 			(uuid "b82e1755-a75f-4587-9760-284eb604696f")
 		)
+		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -27132,7 +26368,7 @@
 	(zone
 		(net 3)
 		(net_name "GND")
-		(layers "F&B.Cu")
+		(layers "F.Cu" "B.Cu")
 		(uuid "c8c6cab0-2abc-4c7e-8cb8-d86c6d6290b3")
 		(hatch edge 0.5)
 		(connect_pads
@@ -31599,4 +30835,5 @@
 			)
 		)
 	)
+	(embedded_fonts no)
 )
